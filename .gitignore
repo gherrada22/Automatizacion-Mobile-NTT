@@ -1,0 +1,11 @@
+# Archivos compilados de Maven
+/target/
+
+# Archivos del IDE IntelliJ
+/.idea/
+*.iml
+
+# Logs y archivos del sistema operativo
+*.log
+.DS_Store
+Thumbs.db
